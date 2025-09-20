@@ -1,0 +1,17 @@
+{
+  "name": "vite-nestjs-shared",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm run build --workspace=shared && npm run build --workspace=nest && npm run build --workspace=vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "workspaces": [
+    "app/nest",
+    "app/vite",
+    "package/shared"
+  ]
+}
